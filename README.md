@@ -46,7 +46,6 @@ The governance rubric I use on AI-generated work has four standards:
 3. **Institutional tone.** Voice, pacing, and messaging match the brand before deployment.
 4. **Upstream iteration.** When an output fails, find out whether the cause was the prompt, the context, or the model, and fix the system, not the symptom.
 
-I applied it to a real analysis and presentation package for the directors of ASU's College of Global Futures: stance scores labeled as not yet validated, keyword-based theme coding labeled as such, claims checked against dated research with unfinished checks marked pending. Nothing from the panel is reproduced publicly.
 
 ## Currently
 
