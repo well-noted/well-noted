@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-labelledby="t d"><title id="t">Thomas E. Tuoti</title><desc id="d">AI Systems Strategist and Complex Systems Researcher. A map of five work areas around a central node.</desc>
+<rect width="1280" height="400" rx="18" fill="#10161e"/>
+<rect x="1" y="1" width="1278" height="398" rx="17" fill="none" stroke="#2f3c4f" stroke-width="2"/>
+<rect x="64" y="72" width="44" height="4" rx="2" fill="#ee8a5e"/>
+<text x="64" y="106" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="15" font-weight="600" letter-spacing="2.6" fill="#ee8a5e">PORTFOLIO &amp; SYSTEMS ARCHITECTURE</text>
+<text x="62" y="192" font-family="'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="78" font-weight="600" letter-spacing="-2.4" fill="#ece6d8">Thomas E. Tuoti</text>
+<text x="64" y="240" font-family="'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="27" fill="#ece6d8">AI Systems Strategist <tspan fill="#6cc0b6" font-style="italic">&amp;</tspan> Complex Systems Researcher</text>
+<text font-family="ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="19" fill="#aab4c2"><tspan x="64" y="290">Bridging content strategy, generative AI architecture,</tspan><tspan x="64" y="318">and institutional storytelling.</tspan></text>
+<g stroke="#2f3c4f" stroke-width="2" fill="none">
+<polyline points="880,106 1010,70 1136,108 1172,244 1040,330 868,262 880,106" stroke-dasharray="3 6"/>
+</g>
+<g stroke="#aab4c2" stroke-opacity=".55" stroke-width="2">
+<line x1="1010" y1="200" x2="880" y2="106"/>
+<line x1="1010" y1="200" x2="1010" y2="70"/>
+<line x1="1010" y1="200" x2="1136" y2="108"/>
+<line x1="1010" y1="200" x2="1172" y2="244"/>
+<line x1="1010" y1="200" x2="1040" y2="330"/>
+<line x1="1010" y1="200" x2="868" y2="262"/>
+<line x1="880" y1="106" x2="826" y2="44"/>
+<line x1="880" y1="106" x2="936" y2="30"/>
+<line x1="1136" y1="108" x2="1196" y2="40"/>
+</g>
+<circle cx="826" cy="44" r="8" fill="#6cc0b6"/>
+<text x="810" y="49" text-anchor="end" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="13" fill="#aab4c2">WikiSage</text>
+<circle cx="936" cy="30" r="8" fill="#6cc0b6"/>
+<text x="952" y="35" text-anchor="start" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="13" fill="#aab4c2">Logos</text>
+<circle cx="1196" cy="40" r="8" fill="#6cc0b6"/>
+<text x="1196" y="68" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="13" fill="#aab4c2">PuppetStudio</text>
+<circle cx="880" cy="106" r="27" fill="#17212e" stroke="#ee8a5e" stroke-width="2.5"/>
+<text x="880" y="111" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#ee8a5e">01</text>
+<text x="880" y="156" text-anchor="middle" font-family="'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="16" font-weight="600" fill="#ece6d8">Systems</text>
+<circle cx="1010" cy="70" r="27" fill="#17212e" stroke="#ee8a5e" stroke-width="2.5"/>
+<text x="1010" y="75" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#ee8a5e">02</text>
+<text x="1010" y="120" text-anchor="middle" font-family="'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="16" font-weight="600" fill="#ece6d8">ABM</text>
+<circle cx="1136" cy="108" r="27" fill="#17212e" stroke="#ee8a5e" stroke-width="2.5"/>
+<text x="1136" y="113" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#ee8a5e">03</text>
+<text x="1136" y="158" text-anchor="middle" font-family="'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="16" font-weight="600" fill="#ece6d8">Institutional</text>
+<circle cx="1172" cy="244" r="27" fill="#17212e" stroke="#ee8a5e" stroke-width="2.5"/>
+<text x="1172" y="249" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#ee8a5e">04</text>
+<text x="1172" y="294" text-anchor="middle" font-family="'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="16" font-weight="600" fill="#ece6d8">Media</text>
+<circle cx="1040" cy="330" r="27" fill="#17212e" stroke="#ee8a5e" stroke-width="2.5"/>
+<text x="1040" y="335" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#ee8a5e">05</text>
+<text x="1040" y="382" text-anchor="middle" font-family="'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="16" font-weight="600" fill="#ece6d8">Governance</text>
+<circle cx="868" cy="262" r="27" fill="#17212e" stroke="#ee8a5e" stroke-width="2.5"/>
+<text x="868" y="267" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#ee8a5e">06</text>
+<text x="868" y="312" text-anchor="middle" font-family="'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="16" font-weight="600" fill="#ece6d8">About</text>
+<circle cx="1010" cy="200" r="36" fill="#ee8a5e"/>
+<text x="1010" y="209" text-anchor="middle" font-family="'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="26" font-weight="700" fill="#10161e">TT</text>
+</svg>
