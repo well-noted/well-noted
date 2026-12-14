@@ -21,7 +21,7 @@ The [portfolio](https://well-noted.github.io/well-noted-portfolio/) is itself a 
 | --- | --- | --- |
 | **[WikiSage](https://github.com/well-noted/WikiSage)** | AI companion plugin for TiddlyWiki. Chat with OpenAI, Anthropic, Gemini, or a local model, and let it search, read, and edit tiddlers with tools. The agent has no delete tool and its edits can be undone. | Open source, MIT |
 | **[Logos](https://github.com/well-noted/Logos)** | Desktop environment for agent-based modeling, written in Rust. It reads and writes NetLogo's `.nlogox` format without loss and runs models on NetLogo or on its own engine, which gives the same numbers as NetLogo 7.0.4 for the same seed (24 of 24 conformance models match). | Preview |
-| **[PuppetStudio](https://github.com/well-noted/PuppetStudio)** | Captioned, animated clips from recorded conversations. Built for the ASU College of Global Futures project below. | Public alpha, MIT |
+| **[PuppetStudio](https://github.com/well-noted/PuppetStudio)** | Captioned, animated clips from recorded conversations. | Public alpha, MIT |
 | **[BatchWise](https://github.com/well-noted/BatchWise)** | Meal-prep planner for Android with per-person macro balancing, batch cooking, inventory, and shopping lists. An optional self-hosted server lets agents plan and shop through MCP or REST. | In development |
 | **[SleepWell](https://github.com/well-noted/SleepWell)** | Ad-free sleep timer for Android. No network access and no analytics. | MIT |
 | **NoteStreams** | My package name for all of my TiddlyWiki plugins, and the second brain built around them: a wiki on MultiWikiServer with a structured tiddler taxonomy and an agent interface through MCP. | Personal |
